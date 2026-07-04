@@ -1,0 +1,16 @@
+h1{
+    color:brown;
+}
+body{
+    background-color: bisque;
+
+}
+input{
+    background-color: rgb(168, 202, 191);
+    box-shadow: 4px 4px 4px black;
+
+}
+textarea{
+    border-color: rgb(255, 0, 0);
+    background-color: rgb(189, 189, 188);
+}
